@@ -9,7 +9,7 @@ Please do not open a public issue, discussion or pull request about a security p
 Report it privately instead, in one of these ways:
 
 - **Email info@datafund.io.** This always works, for every Datafund repository.
-- **Use GitHub's private report.** Some repositories show a **Report a vulnerability** button on their **Security** tab. Where you see it, you can use it. Only you and the maintainers can read the report. GitHub explains how in [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability).
+- **Use GitHub's private report.** A repository may show a **Report a vulnerability** button on its **Security** tab. If it does, you can use it. Only you and the maintainers can read the report. GitHub explains how in [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately).
 
 ## What to include
 
@@ -21,7 +21,7 @@ If you found a leaked key or password, tell us where it is (the file, commit or 
 
 ## What this policy covers
 
-This policy covers the Swarm provenance toolkit:
+The table below lists the parts of the Swarm provenance toolkit.
 
 | Part | Where to find it | Source code |
 |---|---|---|
@@ -35,7 +35,7 @@ This policy covers the Swarm provenance toolkit:
 
 Some parts handle real money, and some do not:
 
-- The production gateway takes payments in real USDC on the Base mainnet network. USDC is a digital coin worth one US dollar. A flaw there can cost people real money.
+- The production gateway takes payments in real USDC on the Base mainnet network. USDC is a digital coin meant to be worth one US dollar. A flaw there can cost people real money.
 - The staging gateway takes Base Sepolia test USDC, which has no real value.
 - The smart contracts are deployed on the Base Sepolia test network only. They hold nothing of real value.
 
